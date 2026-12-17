@@ -1,0 +1,18 @@
+{
+    "total_cases": 20,
+    "baseline_accuracy": 35.0,
+    "memory_accuracy": 50.0,
+    "accuracy_improvement_pp": 15.0,
+    "baseline_correct": 7,
+    "memory_correct": 10,
+    "non_abuse_cases": 17,
+    "baseline_false_abuse": 0,
+    "memory_false_abuse": 0,
+    "baseline_false_abuse_rate": 0.0,
+    "memory_false_abuse_rate": 0.0,
+    "corrected_by_memory": 6,
+    "regressed_with_memory": 3,
+    "average_baseline_time": 6.36,
+    "average_memory_time": 14.93,
+    "total_memories_retrieved": 600
+}

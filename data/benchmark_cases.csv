@@ -1,0 +1,21 @@
+case_id,order_id,product_name,batch_id,complaint,expected_cause,label_source
+T001,O0041,Wireless Headphones,B101,The product stopped functioning during normal use shortly after purchase.,Manufacturing Defect,Synthetic simulated outcome
+T002,O0012,Wireless Headphones,B102,"The shipping carton was intact, but the product inside was damaged and had insufficient protective cushioning.",Packaging Failure,Synthetic simulated outcome
+T003,O0017,Running Shoes,B501,The parcel arrived with a crushed outer box and the product inside was damaged.,Logistics Damage,Synthetic simulated outcome
+T004,O0025,Smartwatch,B201,The product inside the package does not match the item listed in my order.,Warehouse Error,Synthetic simulated outcome
+T005,O0016,Power Bank,B601,The customer requests a refund claiming the item does not function correctly.,Confirmed Return Abuse,Synthetic simulated outcome
+T006,O0023,Wireless Mouse,B902,The customer reports inconsistent performance during normal use.,No Defect Found,Synthetic simulated outcome
+T007,O0054,Wireless Headphones,B101,The device repeatedly fails even when used according to the instructions.,Manufacturing Defect,Synthetic simulated outcome
+T008,O0013,Wireless Headphones,B102,The product arrived damaged because it was moving freely inside the package.,Packaging Failure,Synthetic simulated outcome
+T009,O0019,Wireless Mouse,B901,The package appeared to have been exposed to water during transportation.,Logistics Damage,Synthetic simulated outcome
+T010,O0026,Laptop Backpack,B701,I received a different product variant from the one I purchased.,Warehouse Error,Synthetic simulated outcome
+T011,O0029,Running Shoes,B502,The customer reports that the product is defective and requests a replacement.,Confirmed Return Abuse,Synthetic simulated outcome
+T012,O0027,Wireless Mouse,B902,The customer believes the product is not functioning as expected.,No Defect Found,Synthetic simulated outcome
+T013,O0099,Wireless Headphones,B101,The product has an internal functional problem that appeared during initial use.,Manufacturing Defect,Synthetic simulated outcome
+T014,O0014,Wireless Headphones,B102,"The outer box was undamaged, but the internal protective material was missing.",Packaging Failure,Synthetic simulated outcome
+T015,O0022,Denim Jeans,B801,The shipping carton was visibly damaged when the delivery arrived.,Logistics Damage,Synthetic simulated outcome
+T016,O0038,Power Bank,B602,"The package label matches my order, but the item inside is incorrect.",Warehouse Error,Synthetic simulated outcome
+T017,O0030,Wireless Mouse,B901,The customer requests a return because the item allegedly stopped working.,Confirmed Return Abuse,Synthetic simulated outcome
+T018,O0033,Smartwatch,B202,The customer requests a return due to an unspecified performance issue.,No Defect Found,Synthetic simulated outcome
+T019,O0167,Wireless Headphones,B101,The product stopped functioning during normal use shortly after purchase.,Manufacturing Defect,Synthetic simulated outcome
+T020,O0015,Wireless Headphones,B102,"The shipping carton was intact, but the product inside was damaged and had insufficient protective cushioning.",Packaging Failure,Synthetic simulated outcome

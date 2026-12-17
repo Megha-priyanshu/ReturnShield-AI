@@ -1,0 +1,21 @@
+case_id,order_id,product_name,batch_id,complaint,expected_cause,baseline_cause,memory_cause,baseline_correct,memory_correct,baseline_false_abuse,memory_false_abuse,corrected_by_memory,regressed_with_memory,baseline_time,memory_time,memories_retrieved
+T001,O0041,Wireless Headphones,B101,The product stopped functioning during normal use shortly after purchase.,Manufacturing Defect,Insufficient Evidence,Manufacturing Defect,0,1,0,0,1,0,2.14,3.37,30
+T002,O0012,Wireless Headphones,B102,"The shipping carton was intact, but the product inside was damaged and had insufficient protective cushioning.",Packaging Failure,Packaging Failure,Insufficient Evidence,1,0,0,0,0,1,1.03,4.93,30
+T003,O0017,Running Shoes,B501,The parcel arrived with a crushed outer box and the product inside was damaged.,Logistics Damage,Insufficient Evidence,Packaging Failure,0,0,0,0,0,0,1.44,5.61,30
+T004,O0025,Smartwatch,B201,The product inside the package does not match the item listed in my order.,Warehouse Error,Warehouse Error,Insufficient Evidence,1,0,0,0,0,1,8.07,17.15,30
+T005,O0016,Power Bank,B601,The customer requests a refund claiming the item does not function correctly.,Confirmed Return Abuse,Insufficient Evidence,Insufficient Evidence,0,0,0,0,0,0,8.71,18.75,30
+T006,O0023,Wireless Mouse,B902,The customer reports inconsistent performance during normal use.,No Defect Found,Insufficient Evidence,Insufficient Evidence,0,0,0,0,0,0,10.22,14.28,30
+T007,O0054,Wireless Headphones,B101,The device repeatedly fails even when used according to the instructions.,Manufacturing Defect,Insufficient Evidence,Manufacturing Defect,0,1,0,0,1,0,6.24,17.48,30
+T008,O0013,Wireless Headphones,B102,The product arrived damaged because it was moving freely inside the package.,Packaging Failure,Packaging Failure,Packaging Failure,1,1,0,0,0,0,11.15,12.62,30
+T009,O0019,Wireless Mouse,B901,The package appeared to have been exposed to water during transportation.,Logistics Damage,Insufficient Evidence,Logistics Damage,0,1,0,0,1,0,6.69,20.82,30
+T010,O0026,Laptop Backpack,B701,I received a different product variant from the one I purchased.,Warehouse Error,Insufficient Evidence,Insufficient Evidence,0,0,0,0,0,0,6.8,13.77,30
+T011,O0029,Running Shoes,B502,The customer reports that the product is defective and requests a replacement.,Confirmed Return Abuse,Insufficient Evidence,Insufficient Evidence,0,0,0,0,0,0,9.17,14.11,30
+T012,O0027,Wireless Mouse,B902,The customer believes the product is not functioning as expected.,No Defect Found,Insufficient Evidence,No Defect Found,0,1,0,0,1,0,6.75,14.99,30
+T013,O0099,Wireless Headphones,B101,The product has an internal functional problem that appeared during initial use.,Manufacturing Defect,Insufficient Evidence,Manufacturing Defect,0,1,0,0,1,0,6.53,17.12,30
+T014,O0014,Wireless Headphones,B102,"The outer box was undamaged, but the internal protective material was missing.",Packaging Failure,Packaging Failure,Packaging Failure,1,1,0,0,0,0,8.04,18.41,30
+T015,O0022,Denim Jeans,B801,The shipping carton was visibly damaged when the delivery arrived.,Logistics Damage,Logistics Damage,Insufficient Evidence,1,0,0,0,0,1,9.48,22.82,30
+T016,O0038,Power Bank,B602,"The package label matches my order, but the item inside is incorrect.",Warehouse Error,Warehouse Error,Warehouse Error,1,1,0,0,0,0,1.76,16.61,30
+T017,O0030,Wireless Mouse,B901,The customer requests a return because the item allegedly stopped working.,Confirmed Return Abuse,Insufficient Evidence,Insufficient Evidence,0,0,0,0,0,0,6.2,16.26,30
+T018,O0033,Smartwatch,B202,The customer requests a return due to an unspecified performance issue.,No Defect Found,Insufficient Evidence,Insufficient Evidence,0,0,0,0,0,0,3.18,15.8,30
+T019,O0167,Wireless Headphones,B101,The product stopped functioning during normal use shortly after purchase.,Manufacturing Defect,Insufficient Evidence,Manufacturing Defect,0,1,0,0,1,0,4.02,16.94,30
+T020,O0015,Wireless Headphones,B102,"The shipping carton was intact, but the product inside was damaged and had insufficient protective cushioning.",Packaging Failure,Packaging Failure,Packaging Failure,1,1,0,0,0,0,9.59,16.81,30

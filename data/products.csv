@@ -1,0 +1,11 @@
+product_id,product_name,category,supplier_id,unit_price
+P001,Wireless Headphones,Electronics,S001,3000
+P002,Smartwatch,Electronics,S002,4500
+P003,Bluetooth Speaker,Electronics,S001,2200
+P004,Cotton T-Shirt,Clothing,S003,800
+P005,Running Shoes,Footwear,S004,2500
+P006,Power Bank,Electronics,S002,1500
+P007,Laptop Backpack,Accessories,S005,1800
+P008,Denim Jeans,Clothing,S003,1600
+P009,Wireless Mouse,Electronics,S001,900
+P010,Water Bottle,Lifestyle,S005,600

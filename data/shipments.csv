@@ -1,0 +1,21 @@
+shipment_id,product_id,product_name,supplier_id,batch_id,quantity,unit_price,shipment_value,warehouse_id,status
+SH001,P001,Wireless Headphones,S001,B101,30,3000,90000,W003,Pending
+SH002,P001,Wireless Headphones,S001,B101,11,3000,33000,W001,Pending
+SH003,P001,Wireless Headphones,S001,B101,29,3000,87000,W003,Pending
+SH004,P001,Wireless Headphones,S001,B101,11,3000,33000,W003,Pending
+SH005,P001,Wireless Headphones,S001,B101,11,3000,33000,W001,Pending
+SH006,P001,Wireless Headphones,S001,B102,15,3000,45000,W001,Pending
+SH007,P001,Wireless Headphones,S001,B102,30,3000,90000,W003,Pending
+SH008,P001,Wireless Headphones,S001,B102,5,3000,15000,W002,Pending
+SH009,P001,Wireless Headphones,S001,B102,9,3000,27000,W001,Pending
+SH010,P001,Wireless Headphones,S001,B102,22,3000,66000,W002,Pending
+SH011,P004,Cotton T-Shirt,S003,B401,26,800,20800,W001,Pending
+SH012,P004,Cotton T-Shirt,S003,B401,16,800,12800,W001,Pending
+SH013,P007,Laptop Backpack,S005,B701,10,1800,18000,W002,Pending
+SH014,P002,Smartwatch,S002,B201,28,4500,126000,W002,Pending
+SH015,P010,Water Bottle,S005,B1001,28,600,16800,W001,Pending
+SH016,P009,Wireless Mouse,S001,B902,29,900,26100,W002,Pending
+SH017,P010,Water Bottle,S005,B1001,19,600,11400,W003,Pending
+SH018,P005,Running Shoes,S004,B501,28,2500,70000,W003,Pending
+SH019,P010,Water Bottle,S005,B1002,19,600,11400,W003,Pending
+SH020,P002,Smartwatch,S002,B201,20,4500,90000,W002,Pending
